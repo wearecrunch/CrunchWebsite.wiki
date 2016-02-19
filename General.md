@@ -7,7 +7,9 @@ Project should be on 2 servers.
   
 The Local Server should be connected to Git and GitHub.  
 * You have to edit the files on Local Server first and test them, and when changes made are ok, Commit and Push them.
-* You may also choose in the same Commit and Push to Upload the files on the FTP, otherwise you can do this afterwards from Deployment - Upload to Crunch.
+* You may also choose in the same Commit and Push to Upload the files on the FTP, otherwise you can do this afterwards from Deployment - Upload to Crunch.  
+  
+_Remember to add a message(comment) to your Commit&Push and probably also to link the `commit` in `ISSUES` with a short explanation of what you have done_
 
 ## New Web Project (Asana + GitHub + Unito)  
 Below you will find the general procedures for starting a new Project.  
