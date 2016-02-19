@@ -1,4 +1,13 @@
-# General Procedures
+# General Procedures  
+  
+## Working Procedure  
+Project should be on 2 servers.  
+**1. Local Server (Apache + MySql)**  
+**2. Online (FTP + MySql Server)**  
+  
+The Local Server should be connected to Git and GitHub.  
+* You have to edit the files on Local Server first and test them, and when changes made are ok, Commit and Push them.
+* You may also choose in the same Commit and Push to Upload the files on the FTP, otherwise you can do this afterwards from Deployment - Upload to Crunch.
 
 ## New Web Project (Asana + GitHub + Unito)  
 Below you will find the general procedures for starting a new Project.  
